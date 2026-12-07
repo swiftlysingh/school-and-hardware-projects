@@ -1,6 +1,6 @@
 # School and hardware projects
 
-School, Arduino and Linux projects from 2019 and 2020, moved here from separate repos. Each folder is one original repo, merged with `git subtree` so its full commit history and original authors are kept.
+School, Arduino and Linux projects from 2019 and 2020, copied here from their separate repos. Each folder is one original repo, merged with `git subtree` so its full commit history and original authors are kept.
 
 | Project | Year | Description |
 |---|---|---|
